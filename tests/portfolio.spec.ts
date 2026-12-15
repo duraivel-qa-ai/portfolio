@@ -7,7 +7,7 @@ test.describe('Portfolio', () => {
 
   test('loads with the right title and headline', async ({ page }) => {
     await expect(page).toHaveTitle(/Duraivel D/);
-    await expect(page.getByRole('heading', { level: 1 })).toContainText('I test AI products end to end');
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('I build and test AI products end to end');
   });
 
   test('profile photo has alt text and loads', async ({ page }) => {

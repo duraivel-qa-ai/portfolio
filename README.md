@@ -2,7 +2,7 @@
 
 [![Playwright tests](https://github.com/duraivel-qa-ai/portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/duraivel-qa-ai/portfolio/actions/workflows/tests.yml)
 
-My personal portfolio: **QA Automation Engineer · AI Quality Engineering**.
+My personal portfolio: **SDET · I build and test AI products end to end**.
 
 🔗 **Live:** https://duraivel-qa-ai.vercel.app
 

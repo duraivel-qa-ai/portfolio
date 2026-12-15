@@ -128,9 +128,9 @@ function Hero() {
     <section id="top" className="hero">
       <div className="wrap hero-grid">
         <div className="hero-copy">
-          <p className="eyebrow">QA Automation · AI Quality Engineering</p>
-          <h1>Hi, I'm Duraivel. <span className="grad">I test AI products end to end.</span></h1>
-          <p className="lead">From the React UI to the LLM's answer. Right now I'm testing <Rotator /></p>
+          <p className="eyebrow">SDET · Builder &amp; tester of AI products</p>
+          <h1>Hi, I'm Duraivel. <span className="grad">I build and test AI products end to end.</span></h1>
+          <p className="lead">From the React UI to the LLM's answer. Right now I'm working on <Rotator /></p>
           <div className="cta">
             <a className="btn primary" href={profile.resume} download data-testid="resume-btn"><Icon name="download" /> Download resume</a>
             <a className="btn ghost" href="#contact">Get in touch</a>
@@ -139,7 +139,7 @@ function Hero() {
             <a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><Icon name="linkedin" /></a>
             <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub"><Icon name="github" /></a>
             <a href={`mailto:${profile.email}`} aria-label="Email"><Icon name="mail" /></a>
-            <span className="loc">{profile.location} · Open to QA / SDET / AI QA roles</span>
+            <span className="loc">{profile.location} · Open to SDET, AI QA & React roles</span>
           </div>
         </div>
         <div className="hero-visual">
@@ -322,8 +322,8 @@ function Contact() {
       <div className="wrap contact">
         <Reveal>
           <p className="eyebrow">Contact</p>
-          <h2>Looking for a QA engineer who understands AI?</h2>
-          <p className="sub">I'm open to QA Automation, SDET and AI Quality Engineering roles. The fastest way to reach me is email or LinkedIn.</p>
+          <h2>Looking for an engineer who can build it and break it?</h2>
+          <p className="sub">I'm open to SDET, AI Quality Engineering and React developer roles. The fastest way to reach me is email or LinkedIn.</p>
           <div className="cta center">
             <a className="btn primary" href={`mailto:${profile.email}`} data-testid="email-btn"><Icon name="mail" /> {profile.email}</a>
             <a className="btn ghost" href={profile.linkedin} target="_blank" rel="noreferrer"><Icon name="linkedin" /> LinkedIn</a>

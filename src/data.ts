@@ -1,6 +1,6 @@
 export const profile = {
   name: 'Duraivel D',
-  role: 'QA Automation Engineer',
+  role: 'SDET',
   location: 'Chennai, India',
   email: 'duraivelaparna@gmail.com',
   linkedin: 'https://www.linkedin.com/in/duraivel-qa-ai',
