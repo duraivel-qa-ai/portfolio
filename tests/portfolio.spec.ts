@@ -70,6 +70,17 @@ test.describe('Portfolio', () => {
     await expect(page.getByTestId('email-btn')).toHaveAttribute('href', 'mailto:duraivelaparna@gmail.com');
   });
 
+  test('copy email button copies the address and confirms', async ({ page, context }) => {
+    await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+    const btn = page.getByTestId('copy-email');
+    await btn.scrollIntoViewIfNeeded();
+    await btn.click();
+    await expect(btn).toHaveText(/Copied/);
+    const copied = await page.evaluate(() => navigator.clipboard.readText());
+    expect(copied).toBe('duraivelaparna@gmail.com');
+    await expect(btn).toHaveText(/Copy email/, { timeout: 4000 });
+  });
+
   test('no client names appear on the public page', async ({ page }) => {
     const text = (await page.locator('body').innerText()).toLowerCase();
     for (const name of ['zywave', 'mccain', 'world class health', 'brand institute']) {

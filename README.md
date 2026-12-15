@@ -11,12 +11,13 @@ My personal portfolio: **SDET · I build and test AI products end to end**.
 - **React + TypeScript + Vite** single-page site with dark/light mode and a mobile layout
 - **Interactive LLM-as-a-Judge demo** that scores sample AI answers against a source context (sample data only)
 - **Project filters, animated counters, scroll reveals**, and `prefers-reduced-motion` support
-- **30 Playwright end-to-end tests** on desktop and mobile, run by GitHub Actions on every push
+- **32 Playwright end-to-end tests** on desktop and mobile, run by GitHub Actions on every push
 
 ## What the tests cover
 
 | Area | Checks |
 |---|---|
+| Contact | Email link and Copy email button (clipboard verified) |
 | Content | Title, headline, photo loads with alt text, counters reach final values |
 | Resume | Download link returns a real PDF (HTTP 200, `application/pdf`) |
 | LLM judge demo | Hallucinated answer → `FAIL`, grounded answer → `PASS` |

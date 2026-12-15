@@ -38,6 +38,7 @@ function Icon({ name }: { name: string }) {
     case 'mail': return <svg {...p}><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>;
     case 'linkedin': return <svg {...p}><rect x="3" y="3" width="18" height="18" rx="3" /><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7" /></svg>;
     case 'github': return <svg {...p}><path d="M9 19c-4 1.5-4-2-6-2.5m12 5v-3.5a3 3 0 0 0-.9-2.3c3-.3 6-1.5 6-6.5a5 5 0 0 0-1.4-3.5 4.6 4.6 0 0 0-.1-3.5s-1.1-.3-3.6 1.4a12.4 12.4 0 0 0-6.5 0C6.1 2.4 5 2.7 5 2.7a4.6 4.6 0 0 0-.1 3.5A5 5 0 0 0 3.5 9.7c0 5 3 6.2 6 6.5a3 3 0 0 0-.9 2.3V22" /></svg>;
+    case 'copy': return <svg {...p}><rect x="9" y="9" width="12" height="12" rx="2" /><path d="M5 15V5a2 2 0 0 1 2-2h10" /></svg>;
     case 'menu': return <svg {...p}><path d="M4 7h16M4 12h16M4 17h16" /></svg>;
     default: return null;
   }
@@ -316,6 +317,29 @@ function Skills() {
   );
 }
 
+function CopyEmail() {
+  const [copied, setCopied] = useState(false);
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(profile.email);
+    } catch {
+      const t = document.createElement('textarea');
+      t.value = profile.email;
+      document.body.appendChild(t);
+      t.select();
+      try { document.execCommand('copy'); } catch { /* ignore */ }
+      t.remove();
+    }
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2000);
+  };
+  return (
+    <button className="btn ghost" onClick={copy} data-testid="copy-email" aria-live="polite">
+      <Icon name={copied ? 'check' : 'copy'} /> {copied ? 'Copied ✓' : 'Copy email'}
+    </button>
+  );
+}
+
 function Contact() {
   return (
     <section id="contact" className="section alt">
@@ -326,6 +350,7 @@ function Contact() {
           <p className="sub">I'm open to SDET, AI Quality Engineering and React developer roles. The fastest way to reach me is email or LinkedIn.</p>
           <div className="cta center">
             <a className="btn primary" href={`mailto:${profile.email}`} data-testid="email-btn"><Icon name="mail" /> {profile.email}</a>
+            <CopyEmail />
             <a className="btn ghost" href={profile.linkedin} target="_blank" rel="noreferrer"><Icon name="linkedin" /> LinkedIn</a>
             <a className="btn ghost" href={profile.resume} download><Icon name="download" /> Resume</a>
           </div>
