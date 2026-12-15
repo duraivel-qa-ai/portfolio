@@ -1,6 +1,6 @@
 # Duraivel D · Portfolio
 
-[![Playwright tests](https://github.com/Duraive/portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/Duraive/portfolio/actions/workflows/tests.yml)
+[![Playwright tests](https://github.com/duraivel-qa-ai/portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/duraivel-qa-ai/portfolio/actions/workflows/tests.yml)
 
 My personal portfolio: **QA Automation Engineer · AI Quality Engineering**.
 

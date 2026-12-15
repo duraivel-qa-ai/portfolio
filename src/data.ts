@@ -4,7 +4,7 @@ export const profile = {
   location: 'Chennai, India',
   email: 'duraivelaparna@gmail.com',
   linkedin: 'https://www.linkedin.com/in/duraivel-qa-ai',
-  github: 'https://github.com/Duraive',
+  github: 'https://github.com/duraivel-qa-ai',
   resume: './Duraivel_D_Resume.pdf',
   photo: './duraivel.jpg',
   rotating: ['LLM-as-a-Judge evaluation', 'agentic AI flows', 'REST APIs at scale', 'React front ends', 'CI/CD pipelines'],
